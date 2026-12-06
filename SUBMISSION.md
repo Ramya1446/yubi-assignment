@@ -1,8 +1,8 @@
-**Submission Header:** Problem 1 – High-Precision Bond Pricing Engine
-**Candidate Name:** <FULL NAME>
-**Institution & Roll Identifier:** <COLLEGE NAME> | <ROLL NUMBER>
-**GitHub Repository Link:** <REPO URL>
-**Target Commit Hash:** <SHA>
+**Submission Header:** Problem 1 – High-Precision Bond Pricing Engine  
+**Candidate Name:** Ramya Nakshathra  
+**Institution & Roll Identifier:** Vellore Institute of Technology, Chennai | 23BCE1611  
+**GitHub Repository Link:** https://github.com/Ramya1446/yubi-assignment  
+**Target Commit Hash:** see submission form (code commit `33ff7a2`)
 
 ## 1. Problem Definition
 Turn term sheets (day counts, stubs, EOM, holidays, ex-coupon, amortisation, step-ups, calls) into exact cash flows, and untrusted multi-source quotes into a clean snapshot. Report price, accrued, yield, risk, spread and how demand responds to price, reproducibly and fast.
