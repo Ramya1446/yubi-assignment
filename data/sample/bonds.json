@@ -1,0 +1,1024 @@
+[
+ {
+  "bond_id": "GS2027_01Y",
+  "issue_date": "2024-10-07",
+  "maturity_date": "2027-10-07",
+  "coupon_rate": "7.41",
+  "frequency": 2,
+  "day_count": "30/360",
+  "calendar": "IN",
+  "settlement_days": 1,
+  "business_day_convention": "FOLLOWING",
+  "issuer": "GOI",
+  "rating": "SOV",
+  "sector": "SOVEREIGN"
+ },
+ {
+  "bond_id": "GS2028_02Y",
+  "issue_date": "2022-11-07",
+  "maturity_date": "2028-11-07",
+  "coupon_rate": "7.45",
+  "frequency": 2,
+  "day_count": "30/360",
+  "calendar": "IN",
+  "settlement_days": 1,
+  "business_day_convention": "FOLLOWING",
+  "issuer": "GOI",
+  "rating": "SOV",
+  "sector": "SOVEREIGN"
+ },
+ {
+  "bond_id": "GS2030_03Y",
+  "issue_date": "2026-02-07",
+  "maturity_date": "2030-02-07",
+  "coupon_rate": "7.46",
+  "frequency": 2,
+  "day_count": "30/360",
+  "calendar": "IN",
+  "settlement_days": 1,
+  "business_day_convention": "FOLLOWING",
+  "issuer": "GOI",
+  "rating": "SOV",
+  "sector": "SOVEREIGN"
+ },
+ {
+  "bond_id": "GS2031_05Y",
+  "issue_date": "2022-12-07",
+  "maturity_date": "2031-12-07",
+  "coupon_rate": "7.42",
+  "frequency": 2,
+  "day_count": "30/360",
+  "calendar": "IN",
+  "settlement_days": 1,
+  "business_day_convention": "FOLLOWING",
+  "issuer": "GOI",
+  "rating": "SOV",
+  "sector": "SOVEREIGN"
+ },
+ {
+  "bond_id": "GS2033_07Y",
+  "issue_date": "2022-10-07",
+  "maturity_date": "2033-10-07",
+  "coupon_rate": "7.38",
+  "frequency": 2,
+  "day_count": "30/360",
+  "calendar": "IN",
+  "settlement_days": 1,
+  "business_day_convention": "FOLLOWING",
+  "issuer": "GOI",
+  "rating": "SOV",
+  "sector": "SOVEREIGN"
+ },
+ {
+  "bond_id": "GS2036_10Y",
+  "issue_date": "2024-10-07",
+  "maturity_date": "2036-10-07",
+  "coupon_rate": "7.34",
+  "frequency": 2,
+  "day_count": "30/360",
+  "calendar": "IN",
+  "settlement_days": 1,
+  "business_day_convention": "FOLLOWING",
+  "issuer": "GOI",
+  "rating": "SOV",
+  "sector": "SOVEREIGN"
+ },
+ {
+  "bond_id": "GS2041_14Y",
+  "issue_date": "2025-02-07",
+  "maturity_date": "2041-02-07",
+  "coupon_rate": "7.31",
+  "frequency": 2,
+  "day_count": "30/360",
+  "calendar": "IN",
+  "settlement_days": 1,
+  "business_day_convention": "FOLLOWING",
+  "issuer": "GOI",
+  "rating": "SOV",
+  "sector": "SOVEREIGN"
+ },
+ {
+  "bond_id": "GS2046_20Y",
+  "issue_date": "2024-11-07",
+  "maturity_date": "2046-11-07",
+  "coupon_rate": "7.28",
+  "frequency": 2,
+  "day_count": "30/360",
+  "calendar": "IN",
+  "settlement_days": 1,
+  "business_day_convention": "FOLLOWING",
+  "issuer": "GOI",
+  "rating": "SOV",
+  "sector": "SOVEREIGN"
+ },
+ {
+  "bond_id": "GS2057_30Y",
+  "issue_date": "2025-01-07",
+  "maturity_date": "2057-01-07",
+  "coupon_rate": "7.26",
+  "frequency": 2,
+  "day_count": "30/360",
+  "calendar": "IN",
+  "settlement_days": 1,
+  "business_day_convention": "FOLLOWING",
+  "issuer": "GOI",
+  "rating": "SOV",
+  "sector": "SOVEREIGN"
+ },
+ {
+  "bond_id": "CORP000",
+  "issue_date": "2024-10-15",
+  "maturity_date": "2034-09-19",
+  "calendar": "IN",
+  "settlement_days": 1,
+  "issuer": "ISSUER00",
+  "rating": "AA+",
+  "sector": "NBFC",
+  "frequency": 12,
+  "day_count": "30/360",
+  "ex_coupon_days": 7,
+  "coupon_rate": "7.80",
+  "calls": [
+   {
+    "date": "2030-11-19",
+    "price": "100",
+    "kind": "CALL"
+   }
+  ]
+ },
+ {
+  "bond_id": "CORP001",
+  "issue_date": "2022-02-20",
+  "maturity_date": "2036-07-07",
+  "calendar": "IN",
+  "settlement_days": 1,
+  "issuer": "ISSUER01",
+  "rating": "A",
+  "sector": "PSU",
+  "frequency": 4,
+  "day_count": "30E/360",
+  "business_day_convention": "MODIFIED_FOLLOWING",
+  "coupon_rate": "9.46"
+ },
+ {
+  "bond_id": "CORP002",
+  "issue_date": "2026-10-22",
+  "maturity_date": "2033-04-11",
+  "calendar": "IN",
+  "settlement_days": 1,
+  "issuer": "ISSUER02",
+  "rating": "AA+",
+  "sector": "INFRA",
+  "frequency": 1,
+  "day_count": "ACT/365L",
+  "ex_coupon_days": 15,
+  "maturity_convention": "PRECEDING",
+  "yield_convention": "ANNUAL_ACT365",
+  "coupon_rate": "7.74",
+  "amortization": [
+   {
+    "date": "2027-04-11",
+    "amount": "20"
+   },
+   {
+    "date": "2029-04-11",
+    "amount": "20"
+   },
+   {
+    "date": "2031-04-11",
+    "amount": "20"
+   }
+  ]
+ },
+ {
+  "bond_id": "CORP003",
+  "issue_date": "2023-03-29",
+  "maturity_date": "2030-03-20",
+  "calendar": "IN",
+  "settlement_days": 1,
+  "issuer": "ISSUER03",
+  "rating": "AA",
+  "sector": "BANK",
+  "frequency": 1,
+  "day_count": "ACT/365L",
+  "ex_coupon_days": 15,
+  "maturity_convention": "PRECEDING",
+  "yield_convention": "ANNUAL_ACT365",
+  "coupon_rate": "8.71",
+  "calls": [
+   {
+    "date": "2028-03-20",
+    "price": "100",
+    "kind": "CALL"
+   }
+  ]
+ },
+ {
+  "bond_id": "CORP004",
+  "issue_date": "2024-12-08",
+  "maturity_date": "2038-02-18",
+  "calendar": "IN",
+  "settlement_days": 1,
+  "issuer": "ISSUER04",
+  "rating": "AA",
+  "sector": "NBFC",
+  "frequency": 1,
+  "day_count": "ACT/365L",
+  "ex_coupon_days": 15,
+  "maturity_convention": "PRECEDING",
+  "yield_convention": "ANNUAL_ACT365",
+  "coupon_rate": "9.15",
+  "stub": "LONG",
+  "calls": [
+   {
+    "date": "2032-02-18",
+    "price": "100",
+    "kind": "CALL"
+   }
+  ]
+ },
+ {
+  "bond_id": "CORP005",
+  "issue_date": "2023-10-16",
+  "maturity_date": "2039-05-16",
+  "calendar": "IN",
+  "settlement_days": 1,
+  "issuer": "ISSUER05",
+  "rating": "AA+",
+  "sector": "PSU",
+  "frequency": 12,
+  "day_count": "30/360",
+  "ex_coupon_days": 7,
+  "coupon_rate": "8.81",
+  "calls": [
+   {
+    "date": "2033-03-16",
+    "price": "100",
+    "kind": "CALL"
+   }
+  ]
+ },
+ {
+  "bond_id": "CORP006",
+  "issue_date": "2022-03-07",
+  "maturity_date": "2033-01-11",
+  "calendar": "IN",
+  "settlement_days": 1,
+  "issuer": "ISSUER06",
+  "rating": "AA+",
+  "sector": "INFRA",
+  "frequency": 4,
+  "day_count": "30E/360",
+  "business_day_convention": "MODIFIED_FOLLOWING",
+  "coupon_rate": "8.80"
+ },
+ {
+  "bond_id": "CORP007",
+  "issue_date": "2022-07-28",
+  "maturity_date": "2037-03-20",
+  "calendar": "IN",
+  "settlement_days": 1,
+  "issuer": "ISSUER07",
+  "rating": "AAA",
+  "sector": "BANK",
+  "frequency": 2,
+  "day_count": "ACT/ACT-ICMA",
+  "eom": true,
+  "coupon_rate": "8.27"
+ },
+ {
+  "bond_id": "CORP008",
+  "issue_date": "2022-10-24",
+  "maturity_date": "2035-09-05",
+  "calendar": "IN",
+  "settlement_days": 1,
+  "issuer": "ISSUER08",
+  "rating": "AAA",
+  "sector": "NBFC",
+  "frequency": 12,
+  "day_count": "30/360",
+  "ex_coupon_days": 7,
+  "coupon_rate": "7.72"
+ },
+ {
+  "bond_id": "CORP009",
+  "issue_date": "2024-09-18",
+  "maturity_date": "2041-06-30",
+  "calendar": "IN",
+  "settlement_days": 1,
+  "issuer": "ISSUER09",
+  "rating": "AAA",
+  "sector": "PSU",
+  "frequency": 0,
+  "day_count": "ACT/365F",
+  "coupon_rate": "0",
+  "compounding_frequency": 1
+ },
+ {
+  "bond_id": "CORP010",
+  "issue_date": "2022-01-18",
+  "maturity_date": "2038-06-05",
+  "calendar": "IN",
+  "settlement_days": 1,
+  "issuer": "ISSUER10",
+  "rating": "AA+",
+  "sector": "INFRA",
+  "frequency": 2,
+  "day_count": "ACT/ACT-ICMA",
+  "eom": true,
+  "coupon_rate": "8.09"
+ },
+ {
+  "bond_id": "CORP011",
+  "issue_date": "2023-08-14",
+  "maturity_date": "2040-02-23",
+  "calendar": "IN",
+  "settlement_days": 1,
+  "issuer": "ISSUER11",
+  "rating": "AA+",
+  "sector": "BANK",
+  "frequency": 1,
+  "day_count": "ACT/365L",
+  "ex_coupon_days": 15,
+  "maturity_convention": "PRECEDING",
+  "yield_convention": "ANNUAL_ACT365",
+  "coupon_rate": "8.12"
+ },
+ {
+  "bond_id": "CORP012",
+  "issue_date": "2023-06-09",
+  "maturity_date": "2033-11-01",
+  "calendar": "IN",
+  "settlement_days": 1,
+  "issuer": "ISSUER12",
+  "rating": "AAA",
+  "sector": "NBFC",
+  "frequency": 12,
+  "day_count": "30/360",
+  "ex_coupon_days": 7,
+  "coupon_rate": "7.43",
+  "stub": "LONG",
+  "calls": [
+   {
+    "date": "2030-06-01",
+    "price": "100",
+    "kind": "CALL"
+   }
+  ]
+ },
+ {
+  "bond_id": "CORP013",
+  "issue_date": "2025-10-28",
+  "maturity_date": "2036-10-19",
+  "calendar": "IN",
+  "settlement_days": 1,
+  "issuer": "ISSUER13",
+  "rating": "A",
+  "sector": "PSU",
+  "frequency": 1,
+  "day_count": "ACT/365L",
+  "ex_coupon_days": 15,
+  "maturity_convention": "PRECEDING",
+  "yield_convention": "ANNUAL_ACT365",
+  "coupon_rate": "8.69",
+  "calls": [
+   {
+    "date": "2031-10-19",
+    "price": "100",
+    "kind": "CALL"
+   }
+  ]
+ },
+ {
+  "bond_id": "CORP014",
+  "issue_date": "2026-03-09",
+  "maturity_date": "2032-06-02",
+  "calendar": "IN",
+  "settlement_days": 1,
+  "issuer": "ISSUER14",
+  "rating": "AA+",
+  "sector": "INFRA",
+  "frequency": 2,
+  "day_count": "ACT/ACT-ICMA",
+  "eom": true,
+  "coupon_rate": "8.39"
+ },
+ {
+  "bond_id": "CORP015",
+  "issue_date": "2025-09-13",
+  "maturity_date": "2040-07-31",
+  "calendar": "IN",
+  "settlement_days": 1,
+  "issuer": "ISSUER15",
+  "rating": "AA",
+  "sector": "BANK",
+  "frequency": 12,
+  "day_count": "30/360",
+  "ex_coupon_days": 7,
+  "coupon_rate": "8.48",
+  "calls": [
+   {
+    "date": "2033-10-31",
+    "price": "100",
+    "kind": "CALL"
+   }
+  ]
+ },
+ {
+  "bond_id": "CORP016",
+  "issue_date": "2024-06-24",
+  "maturity_date": "2034-01-09",
+  "calendar": "IN",
+  "settlement_days": 1,
+  "issuer": "ISSUER16",
+  "rating": "AAA",
+  "sector": "NBFC",
+  "frequency": 0,
+  "day_count": "ACT/365F",
+  "coupon_rate": "0",
+  "compounding_frequency": 1
+ },
+ {
+  "bond_id": "CORP017",
+  "issue_date": "2023-06-13",
+  "maturity_date": "2037-06-24",
+  "calendar": "IN",
+  "settlement_days": 1,
+  "issuer": "ISSUER00",
+  "rating": "A",
+  "sector": "PSU",
+  "frequency": 0,
+  "day_count": "ACT/365F",
+  "coupon_rate": "0",
+  "compounding_frequency": 1
+ },
+ {
+  "bond_id": "CORP018",
+  "issue_date": "2022-12-03",
+  "maturity_date": "2033-08-26",
+  "calendar": "IN",
+  "settlement_days": 1,
+  "issuer": "ISSUER01",
+  "rating": "AA",
+  "sector": "INFRA",
+  "frequency": 0,
+  "day_count": "ACT/365F",
+  "coupon_rate": "0",
+  "compounding_frequency": 1
+ },
+ {
+  "bond_id": "CORP019",
+  "issue_date": "2024-11-03",
+  "maturity_date": "2039-05-30",
+  "calendar": "IN",
+  "settlement_days": 1,
+  "issuer": "ISSUER02",
+  "rating": "A",
+  "sector": "BANK",
+  "frequency": 1,
+  "day_count": "ACT/365L",
+  "ex_coupon_days": 15,
+  "maturity_convention": "PRECEDING",
+  "yield_convention": "ANNUAL_ACT365",
+  "coupon_rate": "9.93"
+ },
+ {
+  "bond_id": "CORP020",
+  "issue_date": "2025-01-05",
+  "maturity_date": "2034-07-11",
+  "calendar": "IN",
+  "settlement_days": 1,
+  "issuer": "ISSUER03",
+  "rating": "A",
+  "sector": "NBFC",
+  "frequency": 1,
+  "day_count": "ACT/365L",
+  "ex_coupon_days": 15,
+  "maturity_convention": "PRECEDING",
+  "yield_convention": "ANNUAL_ACT365",
+  "coupon_rate": "9.24",
+  "stub": "LONG"
+ },
+ {
+  "bond_id": "CORP021",
+  "issue_date": "2026-06-10",
+  "maturity_date": "2039-09-07",
+  "calendar": "IN",
+  "settlement_days": 1,
+  "issuer": "ISSUER04",
+  "rating": "AA",
+  "sector": "PSU",
+  "frequency": 12,
+  "day_count": "30/360",
+  "ex_coupon_days": 7,
+  "coupon_rate": "8.56",
+  "amortization": [
+   {
+    "date": "2039-03-07",
+    "amount": "20"
+   },
+   {
+    "date": "2039-05-07",
+    "amount": "20"
+   },
+   {
+    "date": "2039-07-07",
+    "amount": "20"
+   }
+  ],
+  "calls": [
+   {
+    "date": "2033-05-07",
+    "price": "100",
+    "kind": "CALL"
+   }
+  ]
+ },
+ {
+  "bond_id": "CORP022",
+  "issue_date": "2023-03-02",
+  "maturity_date": "2028-05-12",
+  "calendar": "IN",
+  "settlement_days": 1,
+  "issuer": "ISSUER05",
+  "rating": "AA+",
+  "sector": "INFRA",
+  "frequency": 12,
+  "day_count": "30/360",
+  "ex_coupon_days": 7,
+  "coupon_rate": "8.70",
+  "coupon_steps": [
+   {
+    "effective": "2025-03-02",
+    "rate": "9.20"
+   }
+  ],
+  "calls": [
+   {
+    "date": "2027-09-12",
+    "price": "100",
+    "kind": "CALL"
+   }
+  ]
+ },
+ {
+  "bond_id": "CORP023",
+  "issue_date": "2024-03-01",
+  "maturity_date": "2029-04-04",
+  "calendar": "IN",
+  "settlement_days": 1,
+  "issuer": "ISSUER06",
+  "rating": "AA",
+  "sector": "BANK",
+  "frequency": 1,
+  "day_count": "ACT/365L",
+  "ex_coupon_days": 15,
+  "maturity_convention": "PRECEDING",
+  "yield_convention": "ANNUAL_ACT365",
+  "coupon_rate": "9.12",
+  "calls": [
+   {
+    "date": "2028-04-04",
+    "price": "100",
+    "kind": "CALL"
+   }
+  ]
+ },
+ {
+  "bond_id": "CORP024",
+  "issue_date": "2022-02-13",
+  "maturity_date": "2036-01-15",
+  "calendar": "IN",
+  "settlement_days": 1,
+  "issuer": "ISSUER07",
+  "rating": "A",
+  "sector": "NBFC",
+  "frequency": 1,
+  "day_count": "ACT/365L",
+  "ex_coupon_days": 15,
+  "maturity_convention": "PRECEDING",
+  "yield_convention": "ANNUAL_ACT365",
+  "coupon_rate": "10.40",
+  "coupon_steps": [
+   {
+    "effective": "2024-02-13",
+    "rate": "10.90"
+   }
+  ]
+ },
+ {
+  "bond_id": "CORP025",
+  "issue_date": "2022-07-18",
+  "maturity_date": "2032-04-22",
+  "calendar": "IN",
+  "settlement_days": 1,
+  "issuer": "ISSUER08",
+  "rating": "AAA",
+  "sector": "PSU",
+  "frequency": 1,
+  "day_count": "ACT/365L",
+  "ex_coupon_days": 15,
+  "maturity_convention": "PRECEDING",
+  "yield_convention": "ANNUAL_ACT365",
+  "coupon_rate": "6.78"
+ },
+ {
+  "bond_id": "CORP026",
+  "issue_date": "2024-09-29",
+  "maturity_date": "2030-10-22",
+  "calendar": "IN",
+  "settlement_days": 1,
+  "issuer": "ISSUER09",
+  "rating": "AA+",
+  "sector": "INFRA",
+  "frequency": 0,
+  "day_count": "ACT/365F",
+  "coupon_rate": "0",
+  "compounding_frequency": 1
+ },
+ {
+  "bond_id": "CORP027",
+  "issue_date": "2022-03-05",
+  "maturity_date": "2034-05-24",
+  "calendar": "IN",
+  "settlement_days": 1,
+  "issuer": "ISSUER10",
+  "rating": "AAA",
+  "sector": "BANK",
+  "frequency": 0,
+  "day_count": "ACT/365F",
+  "coupon_rate": "0",
+  "compounding_frequency": 1
+ },
+ {
+  "bond_id": "CORP028",
+  "issue_date": "2025-06-22",
+  "maturity_date": "2032-08-06",
+  "calendar": "IN",
+  "settlement_days": 1,
+  "issuer": "ISSUER11",
+  "rating": "AA+",
+  "sector": "NBFC",
+  "frequency": 4,
+  "day_count": "30E/360",
+  "business_day_convention": "MODIFIED_FOLLOWING",
+  "coupon_rate": "8.16",
+  "coupon_steps": [
+   {
+    "effective": "2027-06-22",
+    "rate": "8.66"
+   }
+  ]
+ },
+ {
+  "bond_id": "CORP029",
+  "issue_date": "2026-04-30",
+  "maturity_date": "2036-12-02",
+  "calendar": "IN",
+  "settlement_days": 1,
+  "issuer": "ISSUER12",
+  "rating": "AA",
+  "sector": "PSU",
+  "frequency": 1,
+  "day_count": "ACT/365L",
+  "ex_coupon_days": 15,
+  "maturity_convention": "PRECEDING",
+  "yield_convention": "ANNUAL_ACT365",
+  "coupon_rate": "7.97",
+  "coupon_steps": [
+   {
+    "effective": "2028-04-30",
+    "rate": "8.47"
+   }
+  ],
+  "calls": [
+   {
+    "date": "2031-12-02",
+    "price": "100",
+    "kind": "CALL"
+   }
+  ]
+ },
+ {
+  "bond_id": "CORP030",
+  "issue_date": "2026-01-03",
+  "maturity_date": "2037-03-25",
+  "calendar": "IN",
+  "settlement_days": 1,
+  "issuer": "ISSUER13",
+  "rating": "AAA",
+  "sector": "INFRA",
+  "frequency": 2,
+  "day_count": "ACT/ACT-ICMA",
+  "eom": true,
+  "coupon_rate": "6.92"
+ },
+ {
+  "bond_id": "CORP031",
+  "issue_date": "2025-08-16",
+  "maturity_date": "2029-03-14",
+  "calendar": "IN",
+  "settlement_days": 1,
+  "issuer": "ISSUER14",
+  "rating": "AA",
+  "sector": "BANK",
+  "frequency": 4,
+  "day_count": "30E/360",
+  "business_day_convention": "MODIFIED_FOLLOWING",
+  "coupon_rate": "8.12",
+  "stub": "LONG",
+  "amortization": [
+   {
+    "date": "2027-09-14",
+    "amount": "20"
+   },
+   {
+    "date": "2028-03-14",
+    "amount": "20"
+   },
+   {
+    "date": "2028-09-14",
+    "amount": "20"
+   }
+  ],
+  "calls": [
+   {
+    "date": "2028-03-14",
+    "price": "100",
+    "kind": "CALL"
+   }
+  ]
+ },
+ {
+  "bond_id": "CORP032",
+  "issue_date": "2025-07-21",
+  "maturity_date": "2036-12-06",
+  "calendar": "IN",
+  "settlement_days": 1,
+  "issuer": "ISSUER15",
+  "rating": "AAA",
+  "sector": "NBFC",
+  "frequency": 12,
+  "day_count": "30/360",
+  "ex_coupon_days": 7,
+  "coupon_rate": "7.42"
+ },
+ {
+  "bond_id": "CORP033",
+  "issue_date": "2023-10-09",
+  "maturity_date": "2040-04-30",
+  "calendar": "IN",
+  "settlement_days": 1,
+  "issuer": "ISSUER16",
+  "rating": "AAA",
+  "sector": "PSU",
+  "frequency": 12,
+  "day_count": "30/360",
+  "ex_coupon_days": 7,
+  "coupon_rate": "8.27"
+ },
+ {
+  "bond_id": "CORP034",
+  "issue_date": "2023-01-22",
+  "maturity_date": "2038-02-05",
+  "calendar": "IN",
+  "settlement_days": 1,
+  "issuer": "ISSUER00",
+  "rating": "AA+",
+  "sector": "INFRA",
+  "frequency": 2,
+  "day_count": "ACT/ACT-ICMA",
+  "eom": true,
+  "coupon_rate": "7.73"
+ },
+ {
+  "bond_id": "CORP035",
+  "issue_date": "2022-03-12",
+  "maturity_date": "2040-05-09",
+  "calendar": "IN",
+  "settlement_days": 1,
+  "issuer": "ISSUER01",
+  "rating": "AAA",
+  "sector": "BANK",
+  "frequency": 4,
+  "day_count": "30E/360",
+  "business_day_convention": "MODIFIED_FOLLOWING",
+  "coupon_rate": "6.99"
+ },
+ {
+  "bond_id": "CORP036",
+  "issue_date": "2025-01-28",
+  "maturity_date": "2033-07-13",
+  "calendar": "IN",
+  "settlement_days": 1,
+  "issuer": "ISSUER02",
+  "rating": "AA",
+  "sector": "NBFC",
+  "frequency": 0,
+  "day_count": "ACT/365F",
+  "coupon_rate": "0",
+  "compounding_frequency": 1
+ },
+ {
+  "bond_id": "CORP037",
+  "issue_date": "2022-12-08",
+  "maturity_date": "2032-07-26",
+  "calendar": "IN",
+  "settlement_days": 1,
+  "issuer": "ISSUER03",
+  "rating": "A",
+  "sector": "PSU",
+  "frequency": 4,
+  "day_count": "30E/360",
+  "business_day_convention": "MODIFIED_FOLLOWING",
+  "coupon_rate": "9.33",
+  "stub": "LONG"
+ },
+ {
+  "bond_id": "CORP038",
+  "issue_date": "2025-06-22",
+  "maturity_date": "2035-08-04",
+  "calendar": "IN",
+  "settlement_days": 1,
+  "issuer": "ISSUER04",
+  "rating": "A",
+  "sector": "INFRA",
+  "frequency": 2,
+  "day_count": "ACT/ACT-ICMA",
+  "eom": false,
+  "coupon_rate": "9.86"
+ },
+ {
+  "bond_id": "CORP039",
+  "issue_date": "2025-06-05",
+  "maturity_date": "2030-02-13",
+  "calendar": "IN",
+  "settlement_days": 1,
+  "issuer": "ISSUER05",
+  "rating": "AAA",
+  "sector": "BANK",
+  "frequency": 12,
+  "day_count": "30/360",
+  "ex_coupon_days": 7,
+  "coupon_rate": "7.74",
+  "stub": "LONG",
+  "coupon_steps": [
+   {
+    "effective": "2027-06-05",
+    "rate": "8.24"
+   }
+  ],
+  "calls": [
+   {
+    "date": "2028-08-13",
+    "price": "100",
+    "kind": "CALL"
+   }
+  ]
+ },
+ {
+  "bond_id": "CORP040",
+  "issue_date": "2026-08-07",
+  "maturity_date": "2035-06-21",
+  "calendar": "IN",
+  "settlement_days": 1,
+  "issuer": "ISSUER06",
+  "rating": "AAA",
+  "sector": "NBFC",
+  "frequency": 1,
+  "day_count": "ACT/365L",
+  "ex_coupon_days": 15,
+  "maturity_convention": "PRECEDING",
+  "yield_convention": "ANNUAL_ACT365",
+  "coupon_rate": "7.42",
+  "calls": [
+   {
+    "date": "2031-06-21",
+    "price": "100",
+    "kind": "CALL"
+   }
+  ]
+ },
+ {
+  "bond_id": "CORP041",
+  "issue_date": "2022-01-31",
+  "maturity_date": "2034-08-08",
+  "calendar": "IN",
+  "settlement_days": 1,
+  "issuer": "ISSUER07",
+  "rating": "AA+",
+  "sector": "PSU",
+  "frequency": 2,
+  "day_count": "ACT/ACT-ICMA",
+  "eom": false,
+  "coupon_rate": "7.55",
+  "coupon_steps": [
+   {
+    "effective": "2024-01-31",
+    "rate": "8.05"
+   }
+  ]
+ },
+ {
+  "bond_id": "CORP042",
+  "issue_date": "2023-02-19",
+  "maturity_date": "2040-10-24",
+  "calendar": "IN",
+  "settlement_days": 1,
+  "issuer": "ISSUER08",
+  "rating": "AA+",
+  "sector": "INFRA",
+  "frequency": 0,
+  "day_count": "ACT/365F",
+  "coupon_rate": "0",
+  "compounding_frequency": 1
+ },
+ {
+  "bond_id": "CORP043",
+  "issue_date": "2026-10-10",
+  "maturity_date": "2033-12-05",
+  "calendar": "IN",
+  "settlement_days": 1,
+  "issuer": "ISSUER09",
+  "rating": "AAA",
+  "sector": "BANK",
+  "frequency": 4,
+  "day_count": "30E/360",
+  "business_day_convention": "MODIFIED_FOLLOWING",
+  "coupon_rate": "8.45"
+ },
+ {
+  "bond_id": "CORP044",
+  "issue_date": "2024-07-07",
+  "maturity_date": "2031-10-12",
+  "calendar": "IN",
+  "settlement_days": 1,
+  "issuer": "ISSUER10",
+  "rating": "A",
+  "sector": "NBFC",
+  "frequency": 4,
+  "day_count": "30E/360",
+  "business_day_convention": "MODIFIED_FOLLOWING",
+  "coupon_rate": "9.51"
+ },
+ {
+  "bond_id": "CORP045",
+  "issue_date": "2023-03-03",
+  "maturity_date": "2033-05-09",
+  "calendar": "IN",
+  "settlement_days": 1,
+  "issuer": "ISSUER11",
+  "rating": "A",
+  "sector": "PSU",
+  "frequency": 1,
+  "day_count": "ACT/365L",
+  "ex_coupon_days": 15,
+  "maturity_convention": "PRECEDING",
+  "yield_convention": "ANNUAL_ACT365",
+  "coupon_rate": "9.46"
+ },
+ {
+  "bond_id": "CORP046",
+  "issue_date": "2024-05-15",
+  "maturity_date": "2035-02-16",
+  "calendar": "IN",
+  "settlement_days": 1,
+  "issuer": "ISSUER12",
+  "rating": "AA",
+  "sector": "INFRA",
+  "frequency": 1,
+  "day_count": "ACT/365L",
+  "ex_coupon_days": 15,
+  "maturity_convention": "PRECEDING",
+  "yield_convention": "ANNUAL_ACT365",
+  "coupon_rate": "8.25",
+  "amortization": [
+   {
+    "date": "2029-02-16",
+    "amount": "20"
+   },
+   {
+    "date": "2031-02-16",
+    "amount": "20"
+   },
+   {
+    "date": "2033-02-16",
+    "amount": "20"
+   }
+  ]
+ },
+ {
+  "bond_id": "CORP047",
+  "issue_date": "2022-06-01",
+  "maturity_date": "2039-11-30",
+  "calendar": "IN",
+  "settlement_days": 1,
+  "issuer": "ISSUER13",
+  "rating": "AA+",
+  "sector": "BANK",
+  "frequency": 12,
+  "day_count": "30/360",
+  "ex_coupon_days": 7,
+  "coupon_rate": "8.01"
+ }
+]

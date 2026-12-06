@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools==75.8.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bondengine"
+version = "1.0.0"
+description = "Deterministic, high-precision, vectorised bond pricing engine (Yubi Campus Challenge, Problem 1)"
+requires-python = ">=3.11,<3.14"
+dependencies = ["numpy==2.2.6"]
+
+[project.optional-dependencies]
+test = ["pytest==8.3.5", "hypothesis==6.131.0"]
+
+[project.scripts]
+bondengine = "bondengine.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+bondengine = ["ui.html"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src", "tests"]
+testpaths = ["tests"]
+addopts = "-p no:cacheprovider"

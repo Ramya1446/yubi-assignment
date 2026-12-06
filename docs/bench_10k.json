@@ -1,0 +1,32 @@
+{
+  "env": {
+    "python": "3.12.3",
+    "numpy": "2.2.6",
+    "machine": "x86_64",
+    "cpus": 4,
+    "threads": "numpy default"
+  },
+  "n_bonds": 10000,
+  "cash_flows": 623122,
+  "ticks": 30,
+  "schedule_build_s": 9.008,
+  "compile_s": 4.148,
+  "price_full_book_ms": {
+    "p50": 14.375,
+    "p99": 21.185
+  },
+  "ytm_solve_full_book_ms": {
+    "p50": 57.356,
+    "p99": 69.992
+  },
+  "zspread_solve_full_book_ms": {
+    "p50": 66.813
+  },
+  "pricing_throughput_bonds_per_s": 695639,
+  "scalar_baseline_full_book_ms": 183.8,
+  "speedup_vs_scalar": 12.8,
+  "scalar_vs_vector_max_abs_diff": 2.8421709430404007e-13,
+  "yield_roundtrip_max_abs_err": 5.532241331707155e-13,
+  "deterministic_rerun_identical": true,
+  "batch_composition_bitwise_invariant": true
+}

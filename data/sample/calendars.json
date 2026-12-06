@@ -1,0 +1,36 @@
+[
+ {
+  "name": "IN",
+  "weekend": [
+   5,
+   6
+  ],
+  "fixed_date_rules": [
+   {
+    "month": 1,
+    "day": 26
+   },
+   {
+    "month": 5,
+    "day": 1
+   },
+   {
+    "month": 8,
+    "day": 15
+   },
+   {
+    "month": 10,
+    "day": 2
+   },
+   {
+    "month": 12,
+    "day": 25
+   }
+  ],
+  "rule_years": [
+   2000,
+   2080
+  ],
+  "holidays": []
+ }
+]

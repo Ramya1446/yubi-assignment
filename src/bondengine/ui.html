@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Bond Pricing Engine</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+ body{font:14px/1.45 system-ui,sans-serif;margin:0;background:#f6f7f9;color:#1d2330}
+ header{background:#1d2330;color:#fff;padding:14px 24px;font-weight:600}
+ main{display:grid;grid-template-columns:minmax(320px,420px) 1fr;gap:20px;padding:20px 24px}
+ section{background:#fff;border:1px solid #e3e6ea;border-radius:8px;padding:16px}
+ label{display:block;font-size:12px;color:#5a6270;margin-top:10px}
+ input,select,textarea{width:100%;box-sizing:border-box;padding:6px 8px;border:1px solid #cfd4da;border-radius:6px;font:inherit}
+ textarea{font-family:ui-monospace,monospace;font-size:12px;height:180px}
+ button{margin-top:14px;padding:8px 14px;border:0;border-radius:6px;background:#2457d6;color:#fff;font-weight:600;cursor:pointer}
+ .kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+ .kpi{border:1px solid #e3e6ea;border-radius:6px;padding:8px}.kpi b{display:block;font-size:18px}
+ .kpi span{font-size:11px;color:#5a6270;text-transform:uppercase;letter-spacing:.04em}
+ table{border-collapse:collapse;width:100%;font-size:12px;margin-top:12px}
+ th,td{border-bottom:1px solid #eef0f3;padding:4px 6px;text-align:right}th{color:#5a6270;font-weight:600}
+ td:first-child,th:first-child{text-align:left}.err{color:#b42318;white-space:pre-wrap}
+</style></head><body>
+<header>High-Precision Bond Pricing Engine</header>
+<main>
+<section>
+ <label>Term sheet (JSON)</label>
+ <textarea id="ts">{
+ "bond_id": "DEMO-NCD-2031",
+ "issue_date": "2024-03-15",
+ "maturity_date": "2031-03-15",
+ "coupon_rate": "8.45",
+ "frequency": 1,
+ "day_count": "ACT/365L",
+ "ex_coupon_days": 15,
+ "yield_convention": "ANNUAL_ACT365",
+ "maturity_convention": "PRECEDING"
+}</textarea>
+ <label>Settlement date</label><input id="settle" type="date" value="2026-12-07">
+ <label>Solve from</label>
+ <select id="mode"><option value="yield">Yield (%)</option><option value="clean_price">Clean price</option></select>
+ <label>Value</label><input id="val" value="8.10">
+ <button onclick="go()">Price</button>
+ <div id="err" class="err"></div>
+</section>
+<section>
+ <div class="kpis" id="kpis"></div>
+ <table id="cf"></table>
+</section>
+</main>
+<script>
+const fmt=(x,d=6)=>Number(x).toFixed(d);
+async function go(){
+ const err=document.getElementById('err');err.textContent='';
+ let ts;try{ts=JSON.parse(document.getElementById('ts').value)}catch(e){err.textContent='Term sheet is not valid JSON: '+e.message;return}
+ const mode=document.getElementById('mode').value,v=parseFloat(document.getElementById('val').value);
+ const body={term_sheet:ts,settlement:document.getElementById('settle').value};
+ body[mode]=mode==='yield'?v/100:v;
+ const r=await fetch('/api/price',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)});
+ const j=await r.json();if(!r.ok){err.textContent=(j.code||'')+': '+j.error;return}
+ const k=[['Clean',fmt(j.clean,6)],['Accrued',fmt(j.accrued,6)],['Dirty',fmt(j.dirty,6)],['Yield %',fmt(j.yield*100,6)],
+  ['Mod. duration',fmt(j.modified_duration,4)],['Macaulay',fmt(j.macaulay_duration,4)],['Convexity',fmt(j.convexity,3)],['DV01',fmt(j.dv01,6)]];
+ document.getElementById('kpis').innerHTML=k.map(([a,b])=>`<div class="kpi"><span>${a}</span><b>${b}</b></div>`).join('')+
+  (j.ex_coupon?'<div class="kpi"><span>Status</span><b>Ex-coupon</b></div>':'');
+ document.getElementById('cf').innerHTML='<tr><th>Accrual end</th><th>Pay date</th><th>Amount /100</th><th>t (periods)</th></tr>'+
+  j.cash_flows.map(f=>`<tr><td>${f.accrual_end}</td><td>${f.payment_date}</td><td>${fmt(f.amount,6)}</td><td>${fmt(f.t_periods,6)}</td></tr>`).join('');
+}
+</script></body></html>
